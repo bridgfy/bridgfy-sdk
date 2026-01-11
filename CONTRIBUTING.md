@@ -278,7 +278,7 @@ Use the [Feature Request template](.github/ISSUE_TEMPLATE/feature_request.md):
 
 - Open a [Discussion](https://github.com/bridgfy/bridgfy-sdk/discussions)
 - Check existing [Issues](https://github.com/bridgfy/bridgfy-sdk/issues)
-- Contact: support@bridgfy.com
+- Contact: support@bridgfy.xyz
 
 ## License
 

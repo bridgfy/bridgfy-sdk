@@ -13,7 +13,7 @@ We release patches for security vulnerabilities in the following versions:
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Instead, please report them via email to: **security@bridgfy.com**
+Instead, please report them via email to: **security@bridgfy.xyz**
 
 You should receive a response within 48 hours. If for some reason you do not, please follow up via email to ensure we received your original message.
 
@@ -141,9 +141,9 @@ The Bridgfy SDK:
 
 ## Contact
 
-- **Security Email**: security@bridgfy.com
-- **General Support**: support@bridgfy.com
-- **Documentation**: https://docs.bridgfy.com
+- **Security Email**: security@bridgfy.xyz
+- **General Support**: support@bridgfy.xyz
+- **Documentation**: https://docs.bridgfy.xyz
 
 ## Recognition
 

@@ -75,7 +75,7 @@ console.log('Recent transfers:', executions);
 
 ## Authentication
 
-Get your API key from the [Bridgfy Dashboard](https://dashboard.bridgfy.com).
+Get your API key from the [Bridgfy Dashboard](https://dashboard.bridgfy.xyz).
 
 ```typescript
 import { BridgfyClient } from '@bridgfy/sdk';
@@ -617,12 +617,12 @@ async function findMinimumDeposit(
 
 ## API Reference
 
-For complete API documentation, visit [docs.bridgfy.com](https://docs.bridgfy.com)
+For complete API documentation, visit [docs.bridgfy.xyz](https://docs.bridgfy.xyz)
 
 ## Support
 
-- 📧 Email: support@bridgfy.com
-- 📚 Documentation: https://docs.bridgfy.com
+- 📧 Email: support@bridgfy.xyz
+- 📚 Documentation: https://docs.bridgfy.xyz
 - 🐛 Issues: https://github.com/bridgfy/bridgfy-backend/issues
 
 ## License
