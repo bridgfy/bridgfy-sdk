@@ -1,0 +1,51 @@
+# Source files (only ship compiled dist/)
+src/
+tests/
+examples/
+
+# Config files
+.eslintrc.js
+.eslintignore
+.prettierrc
+.prettierignore
+jest.config.js
+tsconfig.json
+.github/
+
+# Development files
+*.tsbuildinfo
+.eslintcache
+coverage/
+node_modules/
+
+# Test and build artifacts
+*.test.ts
+*.spec.ts
+test-sdk.js
+
+# Documentation (keep essential ones)
+MOVE_SDK_GUIDE.md
+README_FIRST.md
+QUICKSTART.md
+INTEGRATION_GUIDE.md
+setup-new-repo.sh
+
+# Git files
+.git/
+.gitignore
+.gitattributes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Misc
+*.log
+.env
+.env.local
+*.tgz
+.npm
+.yarn

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.js
+!.eslintrc.js
+!jest.config.js
+*.d.ts
+examples/
+test-sdk.js
